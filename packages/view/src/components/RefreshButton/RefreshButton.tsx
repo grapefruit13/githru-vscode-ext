@@ -1,4 +1,3 @@
-import "reflect-metadata";
 import cn from "classnames";
 import ReplayCircleFilledRoundedIcon from "@mui/icons-material/ReplayCircleFilledRounded";
 import { IconButton } from "@mui/material";
